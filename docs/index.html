@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pycods — Aprendizaje Inclusivo de Python</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script defer src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="font-sans">
+
+  <!-- 🎨 FONDO INTERACTIVO -->
+  <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- 🌀 LOADER -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <img src="img/logo.png" alt="Pycods" onerror="this.style.display='none'">
+      <div class="spinner"></div>
+      <p>Cargando Pycods...</p>
+    </div>
+  </div>
+
+  <!-- 🪐 PORTADA -->
+  <header class="hero">
+    <div class="hero-inner">
+      <h1 class="brand">Pycods</h1>
+      <p class="lead">
+        Una aplicación educativa e inclusiva que enseña Python a través del juego y la interacción sensorial.  
+        Diseñada para niños, jóvenes y personas con Trastorno del Espectro Autista (TEA), Pycods busca transformar el aprendizaje de la programación en una experiencia accesible, divertida y significativa.
+      </p>
+    </div>
+  </header>
+
+  <!-- 🌍 CONTENIDO PRINCIPAL -->
+  <main>
+    <!-- 🔸 PLANTEAMIENTO -->
+    <section id="problema" class="section" data-aos="fade-up">
+      <div class="container">
+        <h2>Planteamiento del problema</h2>
+        <p>
+          En la actualidad, aprender a programar es una competencia fundamental en la educación. Sin embargo, los métodos tradicionales de enseñanza no siempre son inclusivos con las necesidades de todos los estudiantes.
+        </p>
+        <p>
+          En Colombia, aproximadamente el 5.65% de los niños mayores de 5 años presentan alguna Necesidad Educativa Especial (NEE), incluyendo el Trastorno del Espectro Autista (TEA).  
+          Muchos de ellos encuentran barreras en las aulas, especialmente cuando el aprendizaje se basa solo en texto o teoría.
+        </p>
+        <p>
+          Surge entonces la necesidad de crear estrategias y herramientas accesibles, donde la programación se aprenda desde la interacción visual, la gamificación y el refuerzo positivo.  
+          De esta necesidad nace <strong>Pycods</strong>, una propuesta innovadora que busca acercar la enseñanza del lenguaje Python a estudiantes con TEA de una manera inclusiva, multisensorial e interactiva.
+        </p>
+        <div class="img-slot"><img src="img/problema.jpg" alt="Planteamiento" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- 🔹 JUSTIFICACIÓN -->
+    <section id="justificacion" class="section alt" data-aos="fade-up">
+      <div class="container">
+        <h2>Justificación</h2>
+        <p>
+          Pycods surge como una herramienta educativa con enfoque inclusivo, alineada con los Objetivos de Desarrollo Sostenible (ODS) de la Agenda 2030, específicamente el ODS 4: <em>“Educación de calidad”</em>.
+        </p>
+        <p>
+          Este proyecto propone una plataforma digital que combina la enseñanza de programación con recursos visuales, auditivos y lúdicos, de modo que los estudiantes con TEA puedan desarrollar habilidades cognitivas y digitales a su propio ritmo.
+        </p>
+        <p>
+          Su implementación favorece el acceso a la educación inclusiva y equitativa, promueve la autonomía del aprendizaje y motiva el desarrollo del pensamiento lógico, resolutivo y creativo en los niños.
+        </p>
+        <div class="img-slot"><img src="img/justificacion.jpg" alt="Justificación" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- 🎯 OBJETIVOS -->
+    <section id="objetivos" class="section" data-aos="fade-up">
+      <div class="container">
+        <h2>Objetivos</h2>
+        <p>
+          <strong>Objetivo general:</strong> Desarrollar un prototipo interactivo y accesible de una aplicación educativa que facilite la enseñanza del lenguaje Python a personas con Trastorno del Espectro Autista, promoviendo su inclusión digital y social.
+        </p>
+        
+            <p> ✓ Diseñar una interfaz educativa que sea visualmente atractiva, intuitiva y adaptada a las características cognitivas del espectro autista.</p>
+            <p> ✓ Incorporar actividades interactivas y gamificadas que fomenten la atención y la participación activa.</p>
+            <p> ✓ Evaluar la efectividad del prototipo mediante pruebas piloto con usuarios y docentes.</p>
+            <p> ✓ Promover el desarrollo de habilidades básicas en programación, lógica y pensamiento computacional.</p>
+        
+        <div class="img-slot"><img src="img/objetivos.png" alt="Objetivos" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- 📚 ANTECEDENTES -->
+    <section id="antecedentes" class="section alt" data-aos="fade-up">
+      <div class="container">
+        <h2>Antecedentes</h2>
+        <p>
+          Diversas investigaciones han demostrado que el uso de recursos digitales interactivos mejora significativamente el proceso de aprendizaje en personas con TEA.
+        </p>
+        <p>
+          A nivel nacional, proyectos como los de Correa & Vallejo (2023) o Sandoval & Riascos (2025) han explorado metodologías inclusivas mediante herramientas TIC.  
+          A nivel internacional, estudios como los de Dolores (2022) y Escobar et al. (2024) destacan el potencial de la gamificación y la programación visual para favorecer la atención y el desarrollo cognitivo.
+        </p>
+        <p>
+          Pycods se apoya en estos antecedentes para ofrecer una alternativa innovadora que combina la lógica de la programación con la motivación del juego, adaptada a las necesidades de cada estudiante.
+        </p>
+        <div class="img-slot"><img src="img/antecedentes.jpg" alt="Antecedentes" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- 💡 PROPUESTA -->
+    <section id="propuesta" class="section" data-aos="fade-up">
+      <div class="container">
+        <h2>Propuesta de Solución</h2>
+        <p>
+          Pycods integra un entorno educativo digital donde el aprendizaje de Python se convierte en una aventura.  
+          A través de módulos visuales, minijuegos y retroalimentación sonora, el usuario avanza paso a paso mientras refuerza conceptos clave del lenguaje de programación.
+        </p>
+        <p>
+          La plataforma permite personalizar la experiencia de acuerdo con las capacidades, nivel de concentración y ritmo de aprendizaje del estudiante, lo que la hace adaptable y verdaderamente inclusiva.
+        </p>
+        <div class="img-slot"><img src="img/propuesta.jpg" alt="Propuesta" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- 🌈 IMPACTO -->
+    <section id="impacto" class="section alt" data-aos="fade-up">
+      <div class="container">
+        <h2>Impacto del Proyecto</h2>
+        <p>
+          Pycods busca inspirar un cambio en la forma de enseñar programación en entornos inclusivos.  
+          Su desarrollo promueve la innovación pedagógica, la integración de tecnologías accesibles y la igualdad de oportunidades en el aprendizaje digital.
+        </p>
+        <p>
+          A largo plazo, este proyecto puede ser base para futuras iniciativas de aprendizaje adaptativo, fortaleciendo el vínculo entre tecnología, inclusión y educación.
+        </p>
+        <div class="img-slot"><img src="img/impacto.jpg" alt="Impacto" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- 🖼️ PÓSTER DEL PROYECTO -->
+    <section id="poster" class="section" data-aos="fade-up">
+      <div class="container">
+        <h2>Póster del Proyecto</h2>
+        <p>Vista del afiche/póster oficial (haz clic para ampliar).</p>
+        <div class="img-slot">
+          <img id="posterImg" src="https://i.postimg.cc/qvCmbPtY/poster.png" alt="Póster del proyecto" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 🎥 VIDEO DEL PROYECTO (YouTube) -->
+    <section id="video" class="section alt" data-aos="fade-up">
+      <div class="container">
+        <h2>Video del Proyecto</h2>
+        <p>Presentación del proyecto en video.</p>
+        <div class="video-viewer" style="aspect-ratio: 16 / 9;">
+          <iframe
+            width="560" height="315"
+            src="https://www.youtube-nocookie.com/embed/TJn2Ivwn7qo"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+            style="width:100%; height:100%; border:0; border-radius:10px; background:#000">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- === 📄 PDF PÚBLICO (ANTES DE CONTACTO) === -->
+    <section id="pdf-publico" class="section" data-aos="fade-up">
+      <div class="container">
+        <h2>Documento del Proyecto (PDF público)</h2>
+        <p>Visualiza o descarga el documento oficial del proyecto.</p>
+        <div class="cta-row" style="margin:10px 0 14px; gap:10px; flex-wrap:wrap;"><a class="btn small" href="https://drive.google.com/file/d/1Yby0OR1iM161AVFaDLm9SDRkEhC2ca32/preview" target="_blank" rel="noopener">Abrir en otra pestaña</a></div>
+        <div class="pdf-viewer doc-trigger" title="Clic para ampliar">
+  <iframe title="Documento Pycods (Google Docs)" loading="lazy" src="https://drive.google.com/file/d/1Yby0OR1iM161AVFaDLm9SDRkEhC2ca32/preview" style="width:100%; height:100%; border:0;"></iframe>
+  <div class="placeholder">Clic para abrir a pantalla completa.</div>
+</div>
+      </div>
+    </section>
+
+    <!-- 🚀 LLAMADO FINAL (sin juego) -->
+    <section id="cta-final" class="section cta" data-aos="zoom-in">
+      <div class="container center">
+        <h3>¿Listo para explorar?</h3>
+        <p>
+          ¡Acompáñanos en esta misión educativa y descubre cómo Pycods convierte el aprendizaje de Python en una experiencia divertida e inclusiva!
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 💬 CONTACTO -->
+  <section id="contacto" class="section" data-aos="fade-up">
+    <div class="container center">
+      <h2>Contáctanos</h2>
+      <p>
+        Si deseas más información sobre el proyecto Pycods, no dudes en contactarnos a través de los siguientes medios:
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>👩‍💻 Nicolas Alejandro Rueda Calderón</h3>
+          <p><strong>Correo institucional:</strong> <a href="mailto:narueda@ucundinamarca.edu.co">narueda@ucundinamarca.edu.co</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/573108792830" target="_blank">+57 310 879 2830</a></p>
+        </div>
+
+        <div class="contact-card">
+          <h3>👨‍💻 Grace Victoria Rodriguez</h3>
+          <p><strong>Correo institucional:</strong> <a href="mailto:gvrodriguez@ucundinamarca.edu.co">gvrodriguez@ucundinamarca.edu.co</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/573138128650" target="_blank">+57 313 812 8650</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🧠 PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="container">
+      <p>Nicolas Alejandro Rueda Calderon - Grace Victoria Rodriguez</p>
+      <p>© 2025 Pycods — Universidad de Cundinamarca</p>
+    </div>
+  </footer>
+
+  <!-- === Modal Lightbox === -->
+  <div id="posterModal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-content">
+      <button id="posterClose" class="modal-close" aria-label="Cerrar">×</button>
+      <img id="posterLarge" class="modal-img" src="https://i.postimg.cc/qvCmbPtY/poster.png" alt="Póster ampliado" />
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', ()=> AOS.init({duration:800, once:true}));
+  </script>
+
+  <!-- === Modal Lightbox para Documento === -->
+  <div id="docModal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-content" style="width:min(1200px,95vw);height:min(90vh,900px);background:#0b1320;">
+      <button id="docClose" class="modal-close" aria-label="Cerrar">×</button>
+      <iframe
+        id="docLarge"
+        class="modal-doc"
+        title="Documento Pycods ampliado"
+        src="https://drive.google.com/file/d/1JRrmMKawfo-T-UkBG1uQxaCWhQVrf-TX/preview"
+        style="width:100%;height:100%;border:0;background:#000"></iframe>
+    </div>
+  </div>
+</body>
+</html>
